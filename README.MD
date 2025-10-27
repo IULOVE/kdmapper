@@ -2,7 +2,7 @@
 
 KDMapper is a simple tool that exploits iqvw64e.sys Intel driver to manually map non-signed drivers in memory
 
-Tested from **Windows 10 1607** to **Windows 11 24H2 26100.4351** :heavy_check_mark:
+Tested from **Windows 10 1607** to **Windows 11 25H2 26200.6899** :heavy_check_mark:
 
 **Note:** Add definition **DISABLE_OUTPUT** to remove all console outputs
 
@@ -85,8 +85,9 @@ Updated and improved by https://github.com/TheCruZ
 
 Initial PDB offsets parser written by https://github.com/Mohi-eddine
 
-Independent Pages allocation written by https://github.com/Herooyyy/
-
-
+Some code cleaning https://github.com/tihomirocrew
 
 Have Fun!!
+
+
+
